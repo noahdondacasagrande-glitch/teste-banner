@@ -2,10 +2,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+
 }
 nav{
-    background-color: rgba(240, 52, 52, 0.925);
-    margin: 5px;
+    background-color: rgb(230, 67, 67);
+    margin: 7px;
     color: white;
     display: flex;
     justify-content: center;
@@ -23,7 +24,6 @@ div{
     font-style: normal;
 }
 #menu{
-    font-family: "Outfit", sans-serif;
     display: flex;
     align-items: center;
     justify-content: flex-end;
@@ -32,15 +32,17 @@ div{
     margin: 30px;
     
 }
-
+#fundo{
+    background-image: url("fundo.jpg");
+    height: 630px;
+}
 #section1{
     display: flex;
     justify-content: center;
     align-items: center;
     color: white;
-    background-image: url("fundo.jpg");
-    height: 540px;
     font-size: xx-large;
+    margin-top: 150PX;
 
     
 }
